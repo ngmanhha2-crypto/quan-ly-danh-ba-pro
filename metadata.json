@@ -1,0 +1,5 @@
+{
+  "name": "Quản Lý Danh Bạ Pro",
+  "description": "Ứng dụng quản lý danh bạ chuyên nghiệp với tính năng đồng bộ Google Contacts và sao lưu Google Sheets.",
+  "requestFramePermissions": []
+}
